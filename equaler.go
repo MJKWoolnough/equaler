@@ -1,5 +1,5 @@
 // Package equaler gives a simple interface to compare objects of arbitrary types.
-package equaler // import "vimagination.zapto.org/equaler"
+package equaler
 
 // Equaler is a simple interface that is used to determine the equality of two
 // variables
